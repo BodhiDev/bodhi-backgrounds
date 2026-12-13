@@ -1,0 +1,10 @@
+Package: bodhi-background-seaside
+Version: 0.01
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: Stefan Uram <the_waiter@bodhilinux.com>
+Description: Bodhi Seaside
+ Bodhi Seaside backkground by Ricardo_Wolvrik.
+ .
+ Bodhi Linux wallpaper made with AI.
